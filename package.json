@@ -54,7 +54,7 @@
     },
     "devDependencies": {
         "@biomejs/biome": "^2.5.15",
-        "@changesets/changelog-github": "^1.0.1",
+        "@changesets/changelog-github": "^2.0.1",
         "@changesets/cli": "^3.0.3",
         "@chromatic-com/storybook": "^5.4.0",
         "@storybook/addon-a11y": "^10.6.1",
